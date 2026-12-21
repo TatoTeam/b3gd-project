@@ -35,6 +35,7 @@ enabled=PackedStringArray()
 
 folder_colors={
 "res://b3gd/": "red",
+"res://b3gd/character_system/": "teal",
 "res://b3gd/chart_data/": "gray",
 "res://b3gd/chart_data/events/": "red",
 "res://b3gd/chart_data/notes/": "red",

@@ -1,7 +1,9 @@
 [gd_scene format=3 uid="uid://5788qcu5udwe"]
 
-[ext_resource type="Script" uid="uid://brcd74t0yv5qo" path="res://b3gd/character.gd" id="1_dxawe"]
+[ext_resource type="Script" uid="uid://dytlhktla1rcw" path="res://b3gd/character_system/char_animated_sprite.gd" id="1_mxfvw"]
 [ext_resource type="Texture2D" uid="uid://0ge8yegmmpci" path="res://prefabs/characters/test/frames/idle0000.png" id="2_fwh4l"]
+[ext_resource type="Script" uid="uid://b8iwk0tir2c73" path="res://b3gd/character_system/character_dancer.gd" id="2_mxfvw"]
+[ext_resource type="Script" uid="uid://dpwg023bi8ci6" path="res://b3gd/character_system/character_singer.gd" id="3_5m03k"]
 [ext_resource type="Texture2D" uid="uid://c7cwjycycdpx" path="res://prefabs/characters/test/frames/idle0001.png" id="3_mxfvw"]
 [ext_resource type="Texture2D" uid="uid://ba8kg4ooyf2cn" path="res://prefabs/characters/test/frames/idle0002.png" id="4_5m03k"]
 [ext_resource type="Texture2D" uid="uid://dfv0gotdsy1qh" path="res://prefabs/characters/test/frames/missdown0000.png" id="5_khjxl"]
@@ -135,11 +137,19 @@ random_pitch = 1.1892071
 streams_count = 1
 stream_0/stream = ExtResource("21_fwh4l")
 
-[node name="TestJoe" type="Node2D" unique_id=737532779 node_paths=PackedStringArray("thing_to_animate", "miss_sound")]
-script = ExtResource("1_dxawe")
-thing_to_animate = NodePath("TestJoe")
-strumline = 1
-miss_sound = NodePath("Ouo")
+[node name="TestJoe" type="Node2D" unique_id=737532779]
+
+[node name="CharacterAnimator" type="Node" parent="." unique_id=1337581975 node_paths=PackedStringArray("animated_sprite")]
+script = ExtResource("1_mxfvw")
+animated_sprite = NodePath("../TestJoe")
+reference_name = "TestJoe"
+metadata/_custom_type_script = "uid://c53a3fvjdhluu"
+
+[node name="CharacterDancer" type="Node" parent="CharacterAnimator" unique_id=899770624]
+script = ExtResource("2_mxfvw")
+
+[node name="CharacterSinger" type="Node" parent="CharacterAnimator" unique_id=273233635]
+script = ExtResource("3_5m03k")
 
 [node name="TestJoe" type="AnimatedSprite2D" parent="." unique_id=1824398302]
 texture_filter = 1
@@ -149,6 +159,6 @@ sprite_frames = SubResource("SpriteFrames_0e6te")
 animation = &"idle"
 autoplay = "idle"
 
-[node name="Ouo" type="AudioStreamPlayer" parent="." unique_id=874779029]
+[node name="Miss" type="AudioStreamPlayer" parent="." unique_id=874779029]
 stream = SubResource("AudioStreamRandomizer_fwh4l")
 max_polyphony = 16
