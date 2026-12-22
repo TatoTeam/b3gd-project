@@ -2,7 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://dfywqgr404x2a" path="res://b3gd/chart_player/chart_player.tscn" id="1_03yvb"]
 [ext_resource type="PackedScene" uid="uid://bt4wd4ck4gv3f" path="res://prefabs/stages/test/test.tscn" id="2_iai5w"]
-[ext_resource type="Resource" uid="uid://bnhfmwhp7e5ba" path="res://songs/test/chart.tres" id="2_u5eyn"]
+[ext_resource type="Resource" path="res://songs/test/chart.tres" id="2_u5eyn"]
 [ext_resource type="PackedScene" uid="uid://5788qcu5udwe" path="res://prefabs/characters/test/test.tscn" id="3_u5eyn"]
 [ext_resource type="PackedScene" uid="uid://cj3squ17mo2kj" path="res://prefabs/characters/speaker/speaker.tscn" id="4_iai5w"]
 
@@ -26,8 +26,13 @@ position = Vector2(44, 76)
 modulate = Color(1, 0, 0, 1)
 position = Vector2(-500, 187)
 scale = Vector2(-1, 1)
-strumline = 0
-note_directions = Array[String](["right", "down", "up", "left"])
+
+[node name="CharacterAnimatorAnimatedSprite" parent="Characters/EvilJoe" index="0" unique_id=1113961340]
+reference_name = "EvilJoe"
+
+[node name="CharacterSinger" parent="Characters/EvilJoe/CharacterAnimatorAnimatedSprite" index="1" unique_id=1010994774]
+strum_line_id = 0
+column_anim_names = Array[String](["right", "down", "up", "left"])
 
 [node name="Camera" type="Camera2D" parent="." unique_id=1923340605 groups=["SceneCamera"]]
 ignore_rotation = false
@@ -42,3 +47,5 @@ position = Vector2(569, 0)
 
 [node name="MiddlePosition" type="Marker2D" parent="CameraTargets" unique_id=689350568]
 position = Vector2(0, -104)
+
+[editable path="Characters/EvilJoe"]

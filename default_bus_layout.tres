@@ -1,0 +1,4 @@
+[gd_resource type="AudioBusLayout" format=3 uid="uid://dduc5i1m7j7ac"]
+
+[resource]
+bus/0/send = &"Background"

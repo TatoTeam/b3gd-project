@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Chart" format=3 uid="uid://bnhfmwhp7e5ba"]
+[gd_resource type="Resource" script_class="Chart" format=3 uid="uid://cw5d7bvtmdhpo"]
 
 [ext_resource type="Script" uid="uid://uba06rj25tk5" path="res://b3gd/chart_data/events/event.gd" id="1_y1qrp"]
 [ext_resource type="Script" uid="uid://cxewr41xtv111" path="res://b3gd/chart_data/events/camera/camera_movement.gd" id="2_vfrlu"]
@@ -96,7 +96,7 @@ metadata/_custom_type_script = "uid://b76ir6ro7hxf0"
 script = ExtResource("6_g0e3h")
 time = 28.75
 
-[sub_resource type="Resource" id="Resource_22oqy"]
+[sub_resource type="Resource" id="Resource_atmq6"]
 script = ExtResource("6_g0e3h")
 length = 0.25
 time = 29.25
@@ -113,7 +113,7 @@ metadata/_custom_type_script = "uid://b76ir6ro7hxf0"
 
 [sub_resource type="Resource" id="Resource_5gmft"]
 script = ExtResource("5_y1qrp")
-notes = Array[ExtResource("6_g0e3h")]([SubResource("Resource_2pvq7"), SubResource("Resource_fygwi"), SubResource("Resource_hjqbk"), SubResource("Resource_nxvwx"), SubResource("Resource_rgr8j"), SubResource("Resource_qlol5"), SubResource("Resource_bsl2y"), SubResource("Resource_3smnk"), SubResource("Resource_mkvh7"), SubResource("Resource_lp8oq"), SubResource("Resource_o2ofx"), SubResource("Resource_22oqy"), SubResource("Resource_il80y"), SubResource("Resource_5t741")])
+notes = Array[ExtResource("6_g0e3h")]([SubResource("Resource_2pvq7"), SubResource("Resource_fygwi"), SubResource("Resource_hjqbk"), SubResource("Resource_nxvwx"), SubResource("Resource_rgr8j"), SubResource("Resource_qlol5"), SubResource("Resource_bsl2y"), SubResource("Resource_3smnk"), SubResource("Resource_mkvh7"), SubResource("Resource_lp8oq"), SubResource("Resource_o2ofx"), SubResource("Resource_atmq6"), SubResource("Resource_il80y"), SubResource("Resource_5t741")])
 
 [sub_resource type="Resource" id="Resource_rp2aj"]
 script = ExtResource("6_g0e3h")
@@ -195,15 +195,7 @@ time = 22.5
 script = ExtResource("6_g0e3h")
 time = 23.625
 
-[sub_resource type="Resource" id="Resource_wi86p"]
-script = ExtResource("6_g0e3h")
-time = 28.875
-
-[sub_resource type="Resource" id="Resource_uu1my"]
-script = ExtResource("6_g0e3h")
-time = 28.875
-
-[sub_resource type="Resource" id="Resource_lhnrq"]
+[sub_resource type="Resource" id="Resource_4tk4n"]
 script = ExtResource("6_g0e3h")
 time = 28.875
 
@@ -218,7 +210,7 @@ time = 31.0
 
 [sub_resource type="Resource" id="Resource_b31qi"]
 script = ExtResource("5_y1qrp")
-notes = Array[ExtResource("6_g0e3h")]([SubResource("Resource_7bq50"), SubResource("Resource_wtlno"), SubResource("Resource_k635b"), SubResource("Resource_6etf8"), SubResource("Resource_fbh0v"), SubResource("Resource_miio7"), SubResource("Resource_g3ar5"), SubResource("Resource_18ymj"), SubResource("Resource_wi86p"), SubResource("Resource_uu1my"), SubResource("Resource_lhnrq"), SubResource("Resource_yoxlx"), SubResource("Resource_rphda")])
+notes = Array[ExtResource("6_g0e3h")]([SubResource("Resource_7bq50"), SubResource("Resource_wtlno"), SubResource("Resource_k635b"), SubResource("Resource_6etf8"), SubResource("Resource_fbh0v"), SubResource("Resource_miio7"), SubResource("Resource_g3ar5"), SubResource("Resource_18ymj"), SubResource("Resource_4tk4n"), SubResource("Resource_yoxlx"), SubResource("Resource_rphda")])
 
 [sub_resource type="Resource" id="Resource_ge333"]
 script = ExtResource("6_g0e3h")
@@ -277,17 +269,7 @@ time = 28.625
 script = ExtResource("6_g0e3h")
 time = 28.625
 
-[sub_resource type="Resource" id="Resource_rfe62"]
-script = ExtResource("6_g0e3h")
-length = 0.25
-time = 29.0
-
-[sub_resource type="Resource" id="Resource_exh5j"]
-script = ExtResource("6_g0e3h")
-length = 0.25
-time = 29.0
-
-[sub_resource type="Resource" id="Resource_vktc7"]
+[sub_resource type="Resource" id="Resource_22oqy"]
 script = ExtResource("6_g0e3h")
 length = 0.25
 time = 29.0
@@ -311,7 +293,7 @@ time = 30.5
 
 [sub_resource type="Resource" id="Resource_7isqr"]
 script = ExtResource("5_y1qrp")
-notes = Array[ExtResource("6_g0e3h")]([SubResource("Resource_ge333"), SubResource("Resource_o4puk"), SubResource("Resource_owtmj"), SubResource("Resource_qpo6l"), SubResource("Resource_o7f4s"), SubResource("Resource_ehtp3"), SubResource("Resource_es6c6"), SubResource("Resource_yf4an"), SubResource("Resource_rhg26"), SubResource("Resource_tsl66"), SubResource("Resource_m0sud"), SubResource("Resource_sc2dq"), SubResource("Resource_y6y7q"), SubResource("Resource_rfe62"), SubResource("Resource_exh5j"), SubResource("Resource_vktc7"), SubResource("Resource_p5nmu"), SubResource("Resource_iyvpw"), SubResource("Resource_jww4p"), SubResource("Resource_yk45f")])
+notes = Array[ExtResource("6_g0e3h")]([SubResource("Resource_ge333"), SubResource("Resource_o4puk"), SubResource("Resource_owtmj"), SubResource("Resource_qpo6l"), SubResource("Resource_o7f4s"), SubResource("Resource_ehtp3"), SubResource("Resource_es6c6"), SubResource("Resource_yf4an"), SubResource("Resource_rhg26"), SubResource("Resource_tsl66"), SubResource("Resource_m0sud"), SubResource("Resource_sc2dq"), SubResource("Resource_y6y7q"), SubResource("Resource_22oqy"), SubResource("Resource_p5nmu"), SubResource("Resource_iyvpw"), SubResource("Resource_jww4p"), SubResource("Resource_yk45f")])
 
 [sub_resource type="Resource" id="Resource_ornok"]
 script = ExtResource("4_s0yfo")
@@ -366,7 +348,7 @@ metadata/_custom_type_script = "uid://b76ir6ro7hxf0"
 script = ExtResource("6_g0e3h")
 time = 24.75
 
-[sub_resource type="Resource" id="Resource_atmq6"]
+[sub_resource type="Resource" id="Resource_wi86p"]
 script = ExtResource("6_g0e3h")
 length = 0.25
 time = 25.25
@@ -383,7 +365,7 @@ metadata/_custom_type_script = "uid://b76ir6ro7hxf0"
 
 [sub_resource type="Resource" id="Resource_hj4t8"]
 script = ExtResource("5_y1qrp")
-notes = Array[ExtResource("6_g0e3h")]([SubResource("Resource_s0yfo"), SubResource("Resource_oqxbn"), SubResource("Resource_pif5e"), SubResource("Resource_2wgma"), SubResource("Resource_gervv"), SubResource("Resource_3e5jf"), SubResource("Resource_s2f6i"), SubResource("Resource_aeoum"), SubResource("Resource_3ti4l"), SubResource("Resource_j6sge"), SubResource("Resource_vv6f0"), SubResource("Resource_atmq6"), SubResource("Resource_mlp50"), SubResource("Resource_46lt8")])
+notes = Array[ExtResource("6_g0e3h")]([SubResource("Resource_s0yfo"), SubResource("Resource_oqxbn"), SubResource("Resource_pif5e"), SubResource("Resource_2wgma"), SubResource("Resource_gervv"), SubResource("Resource_3e5jf"), SubResource("Resource_s2f6i"), SubResource("Resource_aeoum"), SubResource("Resource_3ti4l"), SubResource("Resource_j6sge"), SubResource("Resource_vv6f0"), SubResource("Resource_wi86p"), SubResource("Resource_mlp50"), SubResource("Resource_46lt8")])
 
 [sub_resource type="Resource" id="Resource_7od6n"]
 script = ExtResource("6_g0e3h")
@@ -533,7 +515,7 @@ time = 20.0
 script = ExtResource("6_g0e3h")
 time = 24.625
 
-[sub_resource type="Resource" id="Resource_4tk4n"]
+[sub_resource type="Resource" id="Resource_uu1my"]
 script = ExtResource("6_g0e3h")
 length = 0.25
 time = 25.0
@@ -553,7 +535,7 @@ time = 26.5
 
 [sub_resource type="Resource" id="Resource_8dxfr"]
 script = ExtResource("5_y1qrp")
-notes = Array[ExtResource("6_g0e3h")]([SubResource("Resource_b2qcr"), SubResource("Resource_ir3n0"), SubResource("Resource_5mggj"), SubResource("Resource_msnhh"), SubResource("Resource_tb2p0"), SubResource("Resource_bgo3y"), SubResource("Resource_ce41u"), SubResource("Resource_4gl8w"), SubResource("Resource_ecruf"), SubResource("Resource_43lu7"), SubResource("Resource_uqx3w"), SubResource("Resource_4tk4n"), SubResource("Resource_pqasf"), SubResource("Resource_qfcrx"), SubResource("Resource_1huog")])
+notes = Array[ExtResource("6_g0e3h")]([SubResource("Resource_b2qcr"), SubResource("Resource_ir3n0"), SubResource("Resource_5mggj"), SubResource("Resource_msnhh"), SubResource("Resource_tb2p0"), SubResource("Resource_bgo3y"), SubResource("Resource_ce41u"), SubResource("Resource_4gl8w"), SubResource("Resource_ecruf"), SubResource("Resource_43lu7"), SubResource("Resource_uqx3w"), SubResource("Resource_uu1my"), SubResource("Resource_pqasf"), SubResource("Resource_qfcrx"), SubResource("Resource_1huog")])
 metadata/_custom_type_script = "uid://mae25nhr3e8c"
 
 [sub_resource type="Resource" id="Resource_vn8tq"]

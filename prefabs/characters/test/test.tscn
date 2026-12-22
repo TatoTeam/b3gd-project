@@ -139,17 +139,21 @@ stream_0/stream = ExtResource("21_fwh4l")
 
 [node name="TestJoe" type="Node2D" unique_id=737532779]
 
-[node name="CharacterAnimator" type="Node" parent="." unique_id=1337581975 node_paths=PackedStringArray("animated_sprite")]
+[node name="CharacterAnimatorAnimatedSprite" type="Node" parent="." unique_id=1113961340 node_paths=PackedStringArray("animated_sprite")]
 script = ExtResource("1_mxfvw")
 animated_sprite = NodePath("../TestJoe")
 reference_name = "TestJoe"
-metadata/_custom_type_script = "uid://c53a3fvjdhluu"
+metadata/_custom_type_script = "uid://dytlhktla1rcw"
 
-[node name="CharacterDancer" type="Node" parent="CharacterAnimator" unique_id=899770624]
+[node name="CharacterDancer" type="Node" parent="CharacterAnimatorAnimatedSprite" unique_id=2071753490]
 script = ExtResource("2_mxfvw")
+metadata/_custom_type_script = "uid://b8iwk0tir2c73"
 
-[node name="CharacterSinger" type="Node" parent="CharacterAnimator" unique_id=273233635]
+[node name="CharacterSinger" type="Node" parent="CharacterAnimatorAnimatedSprite" unique_id=1010994774 node_paths=PackedStringArray("miss_player")]
 script = ExtResource("3_5m03k")
+strum_line_id = 1
+miss_player = NodePath("../../Miss")
+metadata/_custom_type_script = "uid://dpwg023bi8ci6"
 
 [node name="TestJoe" type="AnimatedSprite2D" parent="." unique_id=1824398302]
 texture_filter = 1
@@ -158,7 +162,10 @@ position = Vector2(16, -158)
 sprite_frames = SubResource("SpriteFrames_0e6te")
 animation = &"idle"
 autoplay = "idle"
+frame = 3
+frame_progress = 1.0
 
 [node name="Miss" type="AudioStreamPlayer" parent="." unique_id=874779029]
 stream = SubResource("AudioStreamRandomizer_fwh4l")
+volume_db = -7.0
 max_polyphony = 16
