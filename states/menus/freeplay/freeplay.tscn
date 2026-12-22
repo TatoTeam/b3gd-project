@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://cbk31lviufypw" path="res://states/menus/freeplay/freeplaybg.png" id="1_ff5d7"]
 [ext_resource type="Script" uid="uid://fy4fs5hvyrk6" path="res://states/menus/freeplay/scene_detector.gd" id="1_rqawy"]
+[ext_resource type="Texture2D" uid="uid://bf7uafq260dh6" path="res://icon.svg" id="3_5huns"]
 
 [node name="Freeplay" type="Control" unique_id=888896270]
 layout_mode = 3
@@ -36,5 +37,19 @@ scale = Vector2(2, 2)
 size_flags_horizontal = 3
 size_flags_vertical = 3
 script = ExtResource("1_rqawy")
+
+[node name="Icon" type="Sprite2D" parent="." unique_id=1942280198]
+position = Vector2(115, 92)
+scale = Vector2(0.39336494, 0.3222749)
+texture = ExtResource("3_5huns")
+
+[node name="Label" type="Label" parent="." unique_id=154943356]
+layout_mode = 0
+offset_left = 239.0
+offset_top = 52.0
+offset_right = 453.0
+offset_bottom = 79.0
+scale = Vector2(4.1906185, 2.50096)
+text = "Are you ready..? To be 3gd?"
 
 [connection signal="item_activated" from="ItemList" to="ItemList" method="option_pressed"]
