@@ -29,27 +29,56 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -436.0
-offset_top = -338.0
+offset_left = -808.0
+offset_top = -302.0
+offset_right = -430.0
+offset_bottom = 53.5
 grow_horizontal = 2
 grow_vertical = 2
 scale = Vector2(2, 2)
 size_flags_horizontal = 3
 size_flags_vertical = 3
+text_overrun_behavior = 0
+scroll_hint_mode = 1
 script = ExtResource("1_rqawy")
 
 [node name="Icon" type="Sprite2D" parent="." unique_id=1942280198]
-position = Vector2(115, 92)
-scale = Vector2(0.39336494, 0.3222749)
+modulate = Color(0.9647059, 1, 1, 1)
+texture_filter = 1
+position = Vector2(110.5, 93)
+scale = Vector2(0.41469195, 0.31753558)
 texture = ExtResource("3_5huns")
 
-[node name="Label" type="Label" parent="." unique_id=154943356]
+[node name="RichTextLabel2" type="RichTextLabel" parent="." unique_id=80540237]
 layout_mode = 0
-offset_left = 239.0
-offset_top = 52.0
-offset_right = 453.0
+offset_left = 219.0
+offset_top = 51.0
+offset_right = 437.47574
 offset_bottom = 79.0
-scale = Vector2(4.1906185, 2.50096)
-text = "Are you ready..? To be 3gd?"
+scale = Vector2(4.1743765, 3.0157497)
+bbcode_enabled = true
+text = "[b]are you ready?[/b] to [b][rainbow]be 3gd?[/rainbow]"
+
+[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=384382192]
+modulate = Color(0.53333336, 1, 0.5019608, 1)
+layout_mode = 0
+offset_left = 422.99997
+offset_top = 169.0
+offset_right = 477.99997
+offset_bottom = 197.0
+scale = Vector2(4.1245213, 2.1274066)
+bbcode_enabled = true
+text = "[i]songs[/i]"
+
+[node name="RichTextLabel3" type="RichTextLabel" parent="." unique_id=825043751]
+modulate = Color(0.53333336, 1, 1, 1)
+layout_mode = 0
+offset_left = 1171.0001
+offset_top = 217.0
+offset_right = 1391.2584
+offset_bottom = 268.36115
+scale = Vector2(1.9503473, 1.4602474)
+bbcode_enabled = true
+text = "want more debug stuff? add them [b]here[/b]."
 
 [connection signal="item_activated" from="ItemList" to="ItemList" method="option_pressed"]
