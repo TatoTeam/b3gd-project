@@ -47,6 +47,7 @@ folder_colors={
 "res://b3gd/chart_editor/": "gray",
 "res://b3gd/chart_player/": "gray",
 "res://b3gd/chart_player/note_renderer/": "gray",
+"res://b3gd/chart_player/noteskins/": "purple",
 "res://prefabs/": "green",
 "res://prefabs/chart_data/": "gray",
 "res://prefabs/chart_data/events/": "red",
@@ -54,7 +55,8 @@ folder_colors={
 "res://songs/": "blue",
 "res://states/": "yellow",
 "res://states/chart_player/": "red",
-"res://states/chart_player/note_renderer/": "gray"
+"res://states/chart_player/note_renderer/": "gray",
+"res://states/chart_player/noteskins/": "purple"
 }
 
 [global_group]
