@@ -1,0 +1,71 @@
+[gd_scene format=3 uid="uid://b86bpmnyako2q"]
+
+[ext_resource type="AudioStream" uid="uid://c2pg3jr4ci76g" path="res://states/menus/pause/pause.ogg" id="1_nw2wx"]
+[ext_resource type="Script" uid="uid://d27ct0wkhdala" path="res://states/menus/pause/pause.gd" id="1_s3s55"]
+[ext_resource type="Texture2D" uid="uid://bf7uafq260dh6" path="res://icon.svg" id="2_nw2wx"]
+
+[node name="PauseMenu" type="CanvasLayer" unique_id=112004187 node_paths=PackedStringArray("song")]
+process_mode = 3
+layer = 900
+script = ExtResource("1_s3s55")
+song = NodePath("PauseSong")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1855187044]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.5647059)
+
+[node name="PauseSong" type="AudioStreamPlayer" parent="." unique_id=96201778]
+stream = ExtResource("1_nw2wx")
+
+[node name="Unpause" type="Button" parent="." unique_id=1561966795]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -262.0
+offset_top = -157.99997
+offset_right = -6.0
+offset_bottom = -103.99997
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(2.0531685, 2.0559897)
+text = "unpause"
+
+[node name="Freeplay" type="Button" parent="." unique_id=1898120925]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -261.0
+offset_top = 38.0
+offset_right = -5.0
+offset_bottom = 92.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(2.0531685, 2.0559897)
+text = "go to freeplay"
+
+[node name="Icon" type="Sprite2D" parent="." unique_id=1896625676]
+modulate = Color(0.9647059, 1, 1, 1)
+texture_filter = 1
+position = Vector2(110.5, 93)
+scale = Vector2(0.41469195, 0.31753558)
+texture = ExtResource("2_nw2wx")
+
+[node name="RichTextLabel2" type="RichTextLabel" parent="." unique_id=525961848]
+offset_left = 219.0
+offset_top = 51.0
+offset_right = 490.0435
+offset_bottom = 174.93486
+scale = Vector2(3.1581647, 1.6783009)
+bbcode_enabled = true
+text = "[rainbow]b3gd[/rainbow] is the world.. Be 3 to be as you be as you want to be to others as you do upon decision your"
+
+[connection signal="pressed" from="Unpause" to="." method="_on_unpause_pressed"]
+[connection signal="pressed" from="Freeplay" to="." method="_on_freeplay_pressed"]

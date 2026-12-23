@@ -3,6 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://cbk31lviufypw" path="res://states/menus/freeplay/freeplaybg.png" id="1_ff5d7"]
 [ext_resource type="Script" uid="uid://fy4fs5hvyrk6" path="res://states/menus/freeplay/scene_detector.gd" id="1_rqawy"]
 [ext_resource type="Texture2D" uid="uid://bf7uafq260dh6" path="res://icon.svg" id="3_5huns"]
+[ext_resource type="AudioStream" uid="uid://4xcpwjwnnmuy" path="res://states/menus/freeplay/freeplay.ogg" id="4_qvlu0"]
 
 [node name="Freeplay" type="Control" unique_id=888896270]
 layout_mode = 3
@@ -80,5 +81,9 @@ offset_bottom = 268.36115
 scale = Vector2(1.9503473, 1.4602474)
 bbcode_enabled = true
 text = "want more debug stuff? add them [b]here[/b]."
+
+[node name="Freeplay" type="AudioStreamPlayer" parent="." unique_id=1673114158]
+stream = ExtResource("4_qvlu0")
+autoplay = true
 
 [connection signal="item_activated" from="ItemList" to="ItemList" method="option_pressed"]
