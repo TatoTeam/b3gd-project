@@ -1,0 +1,118 @@
+[gd_scene format=3 uid="uid://cu3xnx5wqk6dl"]
+
+[ext_resource type="Script" uid="uid://b5i0xnb6bnrpj" path="res://states/menus/volume/volume_controller.gd" id="1_g21ny"]
+[ext_resource type="AudioStream" uid="uid://nwgw3lpaxmje" path="res://b3gd/chart_editor/note_click.wav" id="2_o2vq1"]
+
+[sub_resource type="Animation" id="Animation_ae8wr"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Panel:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-134, -60)]
+}
+
+[sub_resource type="Animation" id="Animation_g21ny"]
+resource_name = "enter"
+length = 0.3
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Panel:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.3),
+"transitions": PackedFloat32Array(0.27739254, 1),
+"update": 0,
+"values": [Vector2(-134, -50), Vector2(-134, 4)]
+}
+
+[sub_resource type="Animation" id="Animation_6t0ir"]
+resource_name = "exit"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Panel:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(-134, 4), Vector2(-134, -60)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_6t0ir"]
+_data = {
+&"RESET": SubResource("Animation_ae8wr"),
+&"enter": SubResource("Animation_g21ny"),
+&"exit": SubResource("Animation_6t0ir")
+}
+
+[node name="CanvasLayer" type="CanvasLayer" unique_id=1699071383]
+layer = 1000
+
+[node name="VolumeBar" type="Control" parent="." unique_id=422432530]
+layout_mode = 3
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+grow_horizontal = 2
+
+[node name="VolumeController" type="Node" parent="VolumeBar" unique_id=1313669214 node_paths=PackedStringArray("animation_player", "value_to_change", "click_player")]
+script = ExtResource("1_g21ny")
+animation_player = NodePath("../AnimationPlayer")
+enter_animation_name = "enter"
+exit_animation_name = "exit"
+value_to_change = NodePath("../Panel/VBoxContainer/ProgressBar")
+click_player = NodePath("../AudioStreamPlayer")
+
+[node name="Panel" type="Panel" parent="VolumeBar" unique_id=1547739808]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -134.0
+offset_top = -60.0
+offset_right = 134.0
+offset_bottom = -2.0
+grow_horizontal = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="VolumeBar/Panel" unique_id=1429320842]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_right = -4.0
+offset_bottom = -4.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="VolumeBar/Panel/VBoxContainer" unique_id=1015193812]
+layout_mode = 2
+text = "volume"
+horizontal_alignment = 1
+
+[node name="ProgressBar" type="ProgressBar" parent="VolumeBar/Panel/VBoxContainer" unique_id=573359618]
+layout_mode = 2
+size_flags_vertical = 3
+max_value = 1.0
+step = 0.0
+show_percentage = false
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="VolumeBar" unique_id=1499206085]
+libraries/ = SubResource("AnimationLibrary_6t0ir")
+autoplay = &"RESET"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="VolumeBar" unique_id=798217637]
+stream = ExtResource("2_o2vq1")
+volume_db = -6.0
+pitch_scale = 1.2
