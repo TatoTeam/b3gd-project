@@ -1,0 +1,76 @@
+[gd_scene format=3 uid="uid://dmocnu8dn7md"]
+
+[ext_resource type="Script" uid="uid://dgeiwlewjhd38" path="res://b3gd/chart_player/chart_editor_activate.gd" id="1_cmch3"]
+[ext_resource type="Script" uid="uid://c0wyqx6e6hva4" path="res://b3gd/chart_player/countdown.gd" id="2_7hl5r"]
+[ext_resource type="PackedScene" uid="uid://ddppq0i6jkfg4" path="res://b3gd/chart_player/chart_player_essentials.tscn" id="3_r5fsp"]
+[ext_resource type="Script" uid="uid://drva5tked0iuy" path="res://b3gd/chart_player/note_renderer/note_camera.gd" id="4_4hpes"]
+[ext_resource type="PackedScene" uid="uid://bvmvpqtul6k0m" path="res://b3gd/chart_player/note_renderer/strum_line_objects/strum_line_object.tscn" id="5_g3nhb"]
+[ext_resource type="Script" uid="uid://cd8poex7f63c3" path="res://b3gd/chart_player/note_renderer/note_sampler.gd" id="6_6xoxx"]
+[ext_resource type="PackedScene" uid="uid://bqbh4xg126oab" path="res://b3gd/chart_player/noteskins/test_standard/receptor_object.tscn" id="6_7hl5r"]
+[ext_resource type="Script" uid="uid://c1sxpeapp27mt" path="res://b3gd/chart_player/note_renderer/basic_mods/strum_line_seperator.gd" id="7_ip4gu"]
+[ext_resource type="Script" uid="uid://37a415a3svro" path="res://b3gd/chart_player/note_renderer/basic_mods/note_scroller.gd" id="8_731vw"]
+[ext_resource type="PackedScene" uid="uid://b86bpmnyako2q" path="res://states/menus/pause/pause.tscn" id="10_r5fsp"]
+
+[sub_resource type="Environment" id="Environment_v3b1e"]
+
+[node name="ChartPlayer" type="Node" unique_id=192656738 node_paths=PackedStringArray("ui")]
+script = ExtResource("1_cmch3")
+ui = NodePath("UI")
+
+[node name="Countdown" type="Node" parent="." unique_id=1627392416]
+script = ExtResource("2_7hl5r")
+metadata/_custom_type_script = "uid://c0wyqx6e6hva4"
+
+[node name="ChartPlayerEssentials" parent="." unique_id=1770028175 instance=ExtResource("3_r5fsp")]
+
+[node name="UI" type="CanvasLayer" parent="." unique_id=2126257445]
+
+[node name="Strumlines" type="SubViewportContainer" parent="UI" unique_id=1338891566]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+focus_mode = 0
+stretch = true
+
+[node name="StrumlinesSubViewport" type="SubViewport" parent="UI/Strumlines" unique_id=8042913]
+own_world_3d = true
+transparent_bg = true
+handle_input_locally = false
+anisotropic_filtering_level = 0
+size = Vector2i(1920, 1080)
+render_target_update_mode = 4
+
+[node name="Camera3D" type="Camera3D" parent="UI/Strumlines/StrumlinesSubViewport" unique_id=955848793]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 5)
+projection = 2
+current = true
+fov = 10.0
+size = 0.9
+near = 1.0
+far = 80.0
+script = ExtResource("4_4hpes")
+
+[node name="StrumLineObject" parent="UI/Strumlines/StrumlinesSubViewport" unique_id=2053289608 instance=ExtResource("5_g3nhb")]
+receptor_object_scene = ExtResource("6_7hl5r")
+
+[node name="StrumLineObject2" parent="UI/Strumlines/StrumlinesSubViewport" unique_id=1428205653 instance=ExtResource("5_g3nhb")]
+receptor_object_scene = ExtResource("6_7hl5r")
+strum_line_idx = 1
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="UI/Strumlines/StrumlinesSubViewport" unique_id=1732893515]
+environment = SubResource("Environment_v3b1e")
+
+[node name="NoteSampler" type="Node" parent="UI" unique_id=1963452859]
+script = ExtResource("6_6xoxx")
+metadata/_custom_type_script = "uid://cd8poex7f63c3"
+
+[node name="StrumLineSeperator" type="Node" parent="UI/NoteSampler" unique_id=263664569]
+script = ExtResource("7_ip4gu")
+strum_line_offsets = Array[Vector2]([Vector2(0.25, 0.85), Vector2(0.75, 0.85)])
+
+[node name="NoteScroller" type="Node" parent="UI/NoteSampler" unique_id=1455479921]
+script = ExtResource("8_731vw")
+
+[node name="PauseMenu" parent="." unique_id=112004187 instance=ExtResource("10_r5fsp")]

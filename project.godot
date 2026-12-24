@@ -22,6 +22,7 @@ driver/output_latency=9
 [autoload]
 
 Volume="*uid://cu3xnx5wqk6dl"
+SceneQueue="*uid://y86s04kd3i0g"
 
 [display]
 

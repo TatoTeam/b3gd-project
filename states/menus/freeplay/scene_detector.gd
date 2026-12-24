@@ -4,8 +4,9 @@ extends ItemList
 
 func _ready() -> void:
 	for scene_path in all_scenes_in_directory(root_folder):
-		
 		add_item(scene_path)
+	
+	SceneQueue.scene_on_queue_over = "res://states/menus/freeplay/freeplay.tscn"
 
 func all_scenes_in_directory(directory: String) -> Array[String]:
 	var items: Array[String] = []
@@ -18,4 +19,4 @@ func all_scenes_in_directory(directory: String) -> Array[String]:
 	return items
 
 func option_pressed(index: int) -> void:
-	get_tree().change_scene_to_file(get_item_text(index))
+	SceneQueue.start_scene_queue([get_item_text(index)])
