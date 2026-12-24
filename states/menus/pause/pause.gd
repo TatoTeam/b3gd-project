@@ -20,6 +20,8 @@ var paused = false:
 func _input(event: InputEvent) -> void:
 	if get_tree().paused != paused:
 		return
+	if ChartEditor.instance != null and ChartEditor.instance.visible:
+		return
 	if event.is_action_pressed("pause"):
 		paused = !paused
 

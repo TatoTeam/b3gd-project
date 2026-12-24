@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://dbfl322ahe87p"
-path="res://.godot/imported/ouo.wav-487590d50a11804723e19036ab4e006d.sample"
+path="res://.godot/imported/ouo.wav-1a5855d6fa8a20216e5038ebc3f3ff94.sample"
 
 [deps]
 
-source_file="res://prefabs/characters/test/ouo.wav"
-dest_files=["res://.godot/imported/ouo.wav-487590d50a11804723e19036ab4e006d.sample"]
+source_file="res://prefabs/characters/testjoe/ouo.wav"
+dest_files=["res://.godot/imported/ouo.wav-1a5855d6fa8a20216e5038ebc3f3ff94.sample"]
 
 [params]
 

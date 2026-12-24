@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bf15uv20fxqii"
-path="res://.godot/imported/gameover.png-f58a53ea97f3bff0f2c81bc247dba93a.ctex"
+uid="uid://b046v4e3n772y"
+path="res://.godot/imported/test.png-c94b372a789531c658d14106b24ff8e1.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://prefabs/characters/test/gameover.png"
-dest_files=["res://.godot/imported/gameover.png-f58a53ea97f3bff0f2c81bc247dba93a.ctex"]
+source_file="res://prefabs/characters/testjoe/test.png"
+dest_files=["res://.godot/imported/test.png-c94b372a789531c658d14106b24ff8e1.ctex"]
 
 [params]
 

@@ -1,11 +1,13 @@
 [gd_scene format=3 uid="uid://cj3squ17mo2kj"]
 
-[ext_resource type="Script" uid="uid://brcd74t0yv5qo" path="res://b3gd/character_old.gd" id="1_5uds8"]
 [ext_resource type="Texture2D" uid="uid://bamsucw3ndn7r" path="res://prefabs/characters/speaker/frames/bounce0000.png" id="2_0m4af"]
 [ext_resource type="Texture2D" uid="uid://du425218xayk2" path="res://prefabs/characters/speaker/frames/bounce0001.png" id="3_qw8v8"]
 [ext_resource type="Texture2D" uid="uid://b33ly20hlkx8t" path="res://prefabs/characters/speaker/frames/bounce0003.png" id="4_iwymf"]
 [ext_resource type="Texture2D" uid="uid://cq8vuavsghxrt" path="res://prefabs/characters/speaker/frames/sad0000.png" id="5_gr4ql"]
+[ext_resource type="Script" uid="uid://dytlhktla1rcw" path="res://b3gd/character_system/char_animated_sprite.gd" id="6_qw8v8"]
 [ext_resource type="Texture2D" uid="uid://buyvtctd3fane" path="res://prefabs/characters/speaker/frames/sad0001.png" id="6_s6k7h"]
+[ext_resource type="Script" uid="uid://b8iwk0tir2c73" path="res://b3gd/character_system/character_dancer.gd" id="7_iwymf"]
+[ext_resource type="Script" uid="uid://dpwg023bi8ci6" path="res://b3gd/character_system/character_singer.gd" id="8_gr4ql"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_5ad5f"]
 animations = [{
@@ -35,15 +37,7 @@ animations = [{
 "speed": 8.0
 }]
 
-[node name="TestSpeaker" type="Node2D" unique_id=737532779 node_paths=PackedStringArray("thing_to_animate", "miss_sound")]
-script = ExtResource("1_5uds8")
-thing_to_animate = NodePath("TestSpeaker")
-strumline = 1
-note_directions = Array[String](["anim", "anim", "anim", "anim"])
-miss_sound = NodePath("")
-sing_prefix = ""
-miss_prefix = "sad_"
-ignore_sing = true
+[node name="TestSpeaker" type="Node2D" unique_id=737532779]
 
 [node name="TestSpeaker" type="AnimatedSprite2D" parent="." unique_id=1824398302]
 texture_filter = 1
@@ -51,3 +45,22 @@ texture_repeat = 1
 sprite_frames = SubResource("SpriteFrames_5ad5f")
 animation = &"idle"
 autoplay = "idle"
+
+[node name="CharacterAnimatorAnimatedSprite" type="Node" parent="." unique_id=284060536 node_paths=PackedStringArray("animated_sprite")]
+script = ExtResource("6_qw8v8")
+animated_sprite = NodePath("../TestSpeaker")
+reference_name = "TestSpeaker"
+metadata/_custom_type_script = "uid://dytlhktla1rcw"
+
+[node name="CharacterDancer" type="Node" parent="CharacterAnimatorAnimatedSprite" unique_id=339930670]
+script = ExtResource("7_iwymf")
+metadata/_custom_type_script = "uid://b8iwk0tir2c73"
+
+[node name="CharacterSinger" type="Node" parent="CharacterAnimatorAnimatedSprite" unique_id=1217895459]
+script = ExtResource("8_gr4ql")
+strum_line_id = 1
+column_anim_names = Array[String](["sad_anim", "sad_anim", "sad_anim", "sad_anim"])
+ignore_sing = true
+sing_prefix = ""
+miss_prefix = ""
+metadata/_custom_type_script = "uid://dpwg023bi8ci6"
