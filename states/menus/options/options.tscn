@@ -8,6 +8,7 @@
 [ext_resource type="Texture2D" uid="uid://bdkks2vfqiwwd" path="res://b3gd/chart_editor/ui/notes.png" id="5_dv6ux"]
 [ext_resource type="Script" uid="uid://ihfljo000yvv" path="res://states/menus/options/keybind_changer.gd" id="6_dv6ux"]
 [ext_resource type="Script" uid="uid://b7nedrrp75w55" path="res://states/menus/options/end.gd" id="8_ninf8"]
+[ext_resource type="Script" uid="uid://jqsjd770kobk" path="res://states/menus/options/misc_setting_updater.gd" id="9_ufhki"]
 
 [sub_resource type="FontVariation" id="FontVariation_hqp0s"]
 variation_embolden = 1.0
@@ -68,7 +69,25 @@ offset_bottom = 437.0
 scale = Vector2(1.8171614, 1.920488)
 text = "key count"
 
-[node name="SpinBox" type="SpinBox" parent="." unique_id=1691889119]
+[node name="Label2" type="Label" parent="." unique_id=931535309]
+layout_mode = 0
+offset_left = 1312.0
+offset_top = 203.0
+offset_right = 1407.0
+offset_bottom = 226.0
+scale = Vector2(1.8171614, 1.920488)
+text = "input offset:"
+
+[node name="Label3" type="Label" parent="." unique_id=596603496]
+layout_mode = 0
+offset_left = 1664.0
+offset_top = 205.00002
+offset_right = 1723.9836
+offset_bottom = 228.00002
+scale = Vector2(1.8171614, 1.920488)
+text = "ms"
+
+[node name="KeyCount" type="SpinBox" parent="." unique_id=1691889119]
 layout_mode = 0
 offset_left = 965.00006
 offset_top = 413.0
@@ -90,7 +109,7 @@ focus_mode = 0
 text = "Change Binds"
 script = ExtResource("4_ninf8")
 keybind_changer = NodePath("../KeybindChanger")
-keybind_range = NodePath("../SpinBox")
+keybind_range = NodePath("../KeyCount")
 
 [node name="NoteCountRenderer" type="Node2D" parent="." unique_id=902019844]
 position = Vector2(989, 558)
@@ -113,5 +132,27 @@ scale = Vector2(2.1755946, 1.4931344)
 text = "End Options"
 script = ExtResource("8_ninf8")
 
-[connection signal="value_changed" from="SpinBox" to="NoteCountRenderer" method="value_changed"]
+[node name="SpinBox2" type="SpinBox" parent="." unique_id=330820773]
+layout_mode = 0
+offset_left = 1505.0
+offset_top = 201.0
+offset_right = 1591.5
+offset_bottom = 235.00002
+scale = Vector2(1.5561436, 1.4688525)
+
+[node name="Downscroll" type="CheckBox" parent="." unique_id=1902972095]
+layout_mode = 0
+offset_left = 1316.0
+offset_top = 265.00003
+offset_right = 1429.0
+offset_bottom = 296.00003
+scale = Vector2(2.0349813, 1.951336)
+text = "downscroll"
+
+[node name="MiscSettingUpdater" type="Node" parent="." unique_id=482982305]
+script = ExtResource("9_ufhki")
+
+[connection signal="value_changed" from="KeyCount" to="NoteCountRenderer" method="value_changed"]
 [connection signal="input_updated" from="KeybindChanger" to="NoteCountRenderer" method="_on_keybind_changer_input_updated"]
+[connection signal="value_changed" from="SpinBox2" to="MiscSettingUpdater" method="offset_changed"]
+[connection signal="toggled" from="Downscroll" to="MiscSettingUpdater" method="downscroll_toggled"]
