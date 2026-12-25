@@ -19,9 +19,7 @@ func finish_key_count_keybinds() -> void:
 	current_note = -1
 	setting_note_input_keybinds = false
 	
-	for action in InputMap.get_actions():
-		if action.begins_with("ui_"):
-			continue
+	SaveManager.apply_keybinds_to_current_save()
 
 func _input(event: InputEvent) -> void:
 	if !(event is InputEventKey or event is InputEventJoypadButton):
@@ -50,4 +48,3 @@ func _input(event: InputEvent) -> void:
 		current_note += 1
 		if current_note >= key_count:
 			finish_key_count_keybinds()
-	

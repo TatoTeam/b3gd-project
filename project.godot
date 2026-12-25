@@ -23,12 +23,16 @@ driver/output_latency=9
 
 Volume="*uid://cu3xnx5wqk6dl"
 SceneQueue="*uid://y86s04kd3i0g"
+SaveManager="*uid://dn1e72abkw1uu"
 
 [display]
 
 window/size/viewport_width=1920
 window/size/viewport_height=1080
+window/size/window_width_override=1120
+window/size/window_height_override=630
 window/subwindows/embed_subwindows=false
+window/frame_pacing/android/swappy_mode=0
 window/stretch/mode="canvas_items"
 window/vsync/vsync_mode=0
 
@@ -1189,3 +1193,6 @@ note_input_9k8={
 
 rendering_device/driver.windows="d3d12"
 renderer/rendering_method="mobile"
+scaling_3d/mode=5
+scaling_3d/mode.ios=5
+scaling_3d/mode.macos=5

@@ -53,7 +53,7 @@ offset_right = 616.3598
 offset_bottom = 72.19058
 scale = Vector2(4.1743765, 3.0157497)
 bbcode_enabled = true
-text = "[b]are you ready?[/b] to change your [b][rainbow]Settings?[/rainbow]"
+text = "[b]are you ready?[/b] to change your"
 
 [node name="Options" type="AudioStreamPlayer" parent="." unique_id=1673114158]
 stream = ExtResource("3_ninf8")
@@ -76,7 +76,7 @@ offset_right = 1051.5
 offset_bottom = 444.0
 scale = Vector2(1.4902197, 1.5039333)
 min_value = 1.0
-max_value = 33.0
+max_value = 40.0
 value = 4.0
 rounded = true
 
@@ -87,13 +87,14 @@ offset_top = 658.0
 offset_right = 1123.0
 offset_bottom = 728.0
 focus_mode = 0
-text = "Change Binds For Key Counts"
+text = "Change Binds"
 script = ExtResource("4_ninf8")
 keybind_changer = NodePath("../KeybindChanger")
 keybind_range = NodePath("../SpinBox")
 
 [node name="NoteCountRenderer" type="Node2D" parent="." unique_id=902019844]
-position = Vector2(960, 558)
+position = Vector2(989, 558)
+scale = Vector2(2, 2)
 script = ExtResource("4_g7aaw")
 label_settings = SubResource("LabelSettings_ninf8")
 texture = ExtResource("5_dv6ux")
@@ -103,10 +104,11 @@ script = ExtResource("6_dv6ux")
 
 [node name="Button2" type="Button" parent="." unique_id=1649378191]
 layout_mode = 0
-offset_left = 1496.0
-offset_top = 904.0
-offset_right = 1654.0
-offset_bottom = 975.0
+offset_left = 1465.0
+offset_top = 925.99994
+offset_right = 1639.2053
+offset_bottom = 1001.0183
+rotation = -0.030680325
 scale = Vector2(2.1755946, 1.4931344)
 text = "End Options"
 script = ExtResource("8_ninf8")

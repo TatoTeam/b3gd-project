@@ -89,10 +89,12 @@ autoplay = true
 
 [node name="Button" type="Button" parent="." unique_id=895971033]
 layout_mode = 0
-offset_left = 1184.0
-offset_top = 966.0
-offset_right = 1569.0
-offset_bottom = 1050.0
+offset_left = 1404.0
+offset_top = 944.0
+offset_right = 1584.0
+offset_bottom = 991.0
+rotation = -0.033298824
+scale = Vector2(2.462652, 2.045002)
 text = "Options"
 script = ExtResource("5_v47b7")
 
