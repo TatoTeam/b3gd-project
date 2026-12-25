@@ -6,6 +6,8 @@ var volume: float = 1.0:
 		value_to_change.value = value
 		var volume_adj = pow(volume, 2)
 		AudioServer.set_bus_volume_linear(0, volume_adj)
+		
+		SaveManager.current_save.custom_data.volume = volume
 
 @export var volume_step = 0.1
 
@@ -24,6 +26,11 @@ func _ready() -> void:
 	add_child(timer)
 	timer.one_shot = true
 	timer.timeout.connect(hide_volume_bar)
+	
+	if SaveManager.current_save.custom_data.has("volume"):
+		volume = SaveManager.current_save.custom_data.volume
+	else:
+		SaveManager.current_save.custom_data.volume = 1.0
 
 func _input(event: InputEvent) -> void:
 	if event.is_action_pressed("volume_down"):

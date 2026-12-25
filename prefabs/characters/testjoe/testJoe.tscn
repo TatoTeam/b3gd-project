@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://5788qcu5udwe"]
 
-[ext_resource type="Script" uid="uid://dytlhktla1rcw" path="res://b3gd/character_system/char_animated_sprite.gd" id="1_ienae"]
-[ext_resource type="Script" uid="uid://b8iwk0tir2c73" path="res://b3gd/character_system/character_dancer.gd" id="2_grswx"]
-[ext_resource type="Script" uid="uid://dpwg023bi8ci6" path="res://b3gd/character_system/character_singer.gd" id="3_envyd"]
+[ext_resource type="Script" uid="uid://dytlhktla1rcw" path="res://b3gd/character_system/animators/char_animated_sprite.gd" id="1_ienae"]
+[ext_resource type="Script" uid="uid://b8iwk0tir2c73" path="res://b3gd/character_system/modules/character_dancer.gd" id="2_grswx"]
+[ext_resource type="Script" uid="uid://dpwg023bi8ci6" path="res://b3gd/character_system/modules/character_singer.gd" id="3_envyd"]
 [ext_resource type="Texture2D" uid="uid://0ge8yegmmpci" path="res://prefabs/characters/testjoe/frames/idle0000.png" id="4_u04ot"]
 [ext_resource type="Texture2D" uid="uid://c7cwjycycdpx" path="res://prefabs/characters/testjoe/frames/idle0001.png" id="5_yokeh"]
 [ext_resource type="Texture2D" uid="uid://ba8kg4ooyf2cn" path="res://prefabs/characters/testjoe/frames/idle0002.png" id="6_6tdgr"]

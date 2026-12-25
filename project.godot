@@ -21,9 +21,9 @@ driver/output_latency=9
 
 [autoload]
 
-Volume="*uid://cu3xnx5wqk6dl"
-SceneQueue="*uid://y86s04kd3i0g"
 SaveManager="*uid://dn1e72abkw1uu"
+SceneQueue="*uid://y86s04kd3i0g"
+Volume="*uid://cu3xnx5wqk6dl"
 
 [display]
 
@@ -45,6 +45,7 @@ enabled=PackedStringArray()
 folder_colors={
 "res://b3gd/": "red",
 "res://b3gd/character_system/": "teal",
+"res://b3gd/character_system/modules/": "gray",
 "res://b3gd/chart_data/": "gray",
 "res://b3gd/chart_data/events/": "red",
 "res://b3gd/chart_data/notes/": "red",

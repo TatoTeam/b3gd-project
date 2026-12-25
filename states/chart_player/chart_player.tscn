@@ -75,3 +75,4 @@ script = ExtResource("7_ip4gu")
 script = ExtResource("8_731vw")
 
 [node name="PauseMenu" parent="." unique_id=112004187 instance=ExtResource("10_r5fsp")]
+visible = false
