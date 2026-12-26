@@ -139,6 +139,8 @@ offset_top = 201.0
 offset_right = 1591.5
 offset_bottom = 235.00002
 scale = Vector2(1.5561436, 1.4688525)
+min_value = -1000.0
+max_value = 1000.0
 
 [node name="Downscroll" type="CheckBox" parent="." unique_id=1902972095]
 layout_mode = 0
@@ -149,8 +151,10 @@ offset_bottom = 296.00003
 scale = Vector2(2.0349813, 1.951336)
 text = "downscroll"
 
-[node name="MiscSettingUpdater" type="Node" parent="." unique_id=482982305]
+[node name="MiscSettingUpdater" type="Node" parent="." unique_id=482982305 node_paths=PackedStringArray("offset", "downscroll")]
 script = ExtResource("9_ufhki")
+offset = NodePath("../SpinBox2")
+downscroll = NodePath("../Downscroll")
 
 [connection signal="value_changed" from="KeyCount" to="NoteCountRenderer" method="value_changed"]
 [connection signal="input_updated" from="KeybindChanger" to="NoteCountRenderer" method="_on_keybind_changer_input_updated"]
